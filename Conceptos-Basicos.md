@@ -4,4 +4,4 @@
 
 ## Argumentos a la macro println
 
-[Println!](https://github.com/Tylung/rust-apuntes/Println!)
+[Println!](https://github.com/Tylung/rust-apuntes/wiki/Println)

@@ -12,7 +12,7 @@ Rust desde sus inicios nació con la idea de ser un lenguaje seguro, rápido y e
 * Manejador de paquetes ( cargo )
 * Rust language server - Que es un servidor para que lenguaje tenga soporte en diferentes IDE´s
 * Ownership - Este evita tener un recolector de basura o garbage collector
-* Borrowing - En lugar de pasar objetos por valor ( T), los objetos se pueden pasar por referencia ( &T).
+* Borrowing - En lugar de pasar objetos por valor ( `T` ), los objetos se pueden pasar por referencia ( `&T` ).
 
 ## Que se puede hacer con Rust?
 

@@ -1,4 +1,4 @@
-# Bienvenido a las notas de rust!
+# Bienvenido a las notas de rust! 🦀
 
 ## Intro
 

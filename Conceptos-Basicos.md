@@ -12,4 +12,4 @@
 
 ## Variables, Constantes y Shadowing en Rust
 
-[Let-Const](https://github.com/Tylung/rust-apuntes/wiki/Variables-Constantes-Shadowing)
+[Let-Const](https://github.com/Tylung/rust-apuntes/wiki/Variables-y-Mutabilidad)

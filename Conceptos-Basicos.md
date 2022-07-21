@@ -1,6 +1,6 @@
 ## Hola Mundo en Rust
 
-[Hola Mundo](https://github.com/Tylung/rust-apuntes/Hola-mundo)
+[Hola Mundo](https://github.com/Tylung/rust-apuntes/wiki/Hola-mundo)
 
 ## Argumentos a la macro println
 

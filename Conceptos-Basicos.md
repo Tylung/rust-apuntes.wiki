@@ -9,3 +9,7 @@
 ## Macros
 
 [Que es una macro?](https://github.com/Tylung/rust-apuntes/wiki/Macros)
+
+## Variables, Constantes y Shadowing en Rust
+
+[Variables-Constantes-Shadowing](https://github.com/Tylung/rust-apuntes/wiki/Variables-Constantes-Shadowing)

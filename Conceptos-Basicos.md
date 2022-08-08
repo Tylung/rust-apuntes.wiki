@@ -13,3 +13,7 @@
 ## Variables, Constantes y Shadowing en Rust
 
 [Let-Const](https://github.com/Tylung/rust-apuntes/wiki/Variables-y-Mutabilidad)
+
+## Tipos de datos primitivos ( Char, Bool, integer, float )
+
+[Tipos de datos](https://github.com/Tylung/rust-apuntes/wiki/Tipos-de-datos)

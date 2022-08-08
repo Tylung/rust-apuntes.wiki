@@ -1,5 +1,3 @@
-## Tipos compuestos 
-
 En Rust existen 2 tipos compuestos, es decir tipos de datos que pueden llegar a tener otros tipos de datos dentro de si mismos
 
 ## Tuplas

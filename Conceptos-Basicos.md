@@ -18,6 +18,6 @@
 
 [Tipos de datos](https://github.com/Tylung/rust-apuntes/wiki/Tipos-de-datos)
 
-## Tipos compuestos
+## Tipos compuestos ( Tuples, Arrays )
 
 [Tipos Compuestos](https://github.com/Tylung/rust-apuntes/wiki/Tipos-Compuestos)

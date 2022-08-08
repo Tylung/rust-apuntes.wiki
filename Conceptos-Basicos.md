@@ -17,3 +17,7 @@
 ## Tipos de datos primitivos ( Char, Bool, integer, float )
 
 [Tipos de datos](https://github.com/Tylung/rust-apuntes/wiki/Tipos-de-datos)
+
+## Tipos compuestos
+
+[Tipos Compuestos](https://github.com/Tylung/rust-apuntes/wiki/Tipos-Compuestos)
